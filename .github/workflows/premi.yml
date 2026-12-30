@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # ultima versione del branch, non quella di quando il run è entrato in coda
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
